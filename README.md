@@ -4,7 +4,27 @@
 A cloud-based application deployment system designed to minimize downtime, reduce deployment risks, and enable faster recovery using the Blue-Green Deployment strategy on AWS.
 
 ---
+---
 
+## 👩‍💻 Team Members
+
+**KL University – Bachupally Campus, Hyderabad**  
+Department of Computer Science & Engineering
+
+| Name | Registration Number |
+|---|---|
+| Guttikonda Gayathri | 2520030465 |
+| Bhavana D. | 2520030242 |
+| M. Hasini | 2520030228 |
+
+**Section:** 4  
+**Team Number:** 6
+
+**Project Guide:** Dr. V. Siressha
+
+**Academic Year:** 2026–2027
+
+---
 ## 📌 Project Overview
 
 The **Blue-Green Deployment and Rollback Management System** is a cloud-based DevOps project that aims to make application deployment safer and more reliable.
@@ -205,27 +225,6 @@ Through this project, we aim to gain practical knowledge of:
 - Application monitoring and logging.
 - Deployment failure handling and rollback mechanisms.
 
----
-
-## 👩‍💻 Team Members
-
-**KL University – Bachupally Campus, Hyderabad**  
-Department of Computer Science & Engineering
-
-| Name | Registration Number |
-|---|---|
-| Guttikonda Gayathri | 2520030465 |
-| Bhavana D. | 2520030242 |
-| M. Hasini | 2520030228 |
-
-**Section:** 4  
-**Team Number:** 6
-
-**Project Guide:** Dr. V. Siressha
-
-**Academic Year:** 2026–2027
-
----
 
 ## 📌 Project Status
 
